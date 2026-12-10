@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>StatusPulse - Service Health Monitor</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <header class="top">
+      <div>
+        <p class="tag">IT HELP DESK</p>
+        <h1>StatusPulse</h1>
+        <p class="subtitle">Live service health monitor</p>
+      </div>
+      <button id="checkNow" class="check-button">Check now</button>
+    </header>
+
+    <section class="summary">
+      <div>
+        <p class="small-title">OVERALL SYSTEM STATUS</p>
+        <h2 id="overallStatus">Checking services...</h2>
+        <p id="statusMessage">Please wait while services are checked.</p>
+      </div>
+      <div class="summary-right">
+        <span id="upCount">0 Up</span>
+        <span id="slowCount">0 Slow</span>
+        <span id="downCount">0 Down</span>
+      </div>
+    </section>
+
+    <section class="section-heading">
+      <div>
+        <h2>Services</h2>
+        <p>Each service is checked independently.</p>
+      </div>
+      <p id="lastChecked">Last checked: --</p>
+    </section>
+
+    <section id="serviceList" class="service-grid">
+      <p class="loading">Loading services...</p>
+    </section>
+
+    <footer>Automatic refresh every 30 seconds</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
